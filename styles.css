@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f9fafb;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+/* Contenedor con display: grid */
+.grilla {
+  display: grid;
+  gap: 15px; /* espacio uniforme */
+}
+
+/* Estilo de cada columna */
+.columna {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Pantallas grandes (3 columnas) */
+@media (min-width: 992px) {
+  .grilla {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Pantallas medianas (2 columnas) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .grilla {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Pantallas pequeñas (1 columna) */
+@media (max-width: 767px) {
+  .grilla {
+    grid-template-columns: 1fr;
+  }
+}
